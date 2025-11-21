@@ -1,0 +1,8 @@
+numpy
+opencv-python
+scikit-learn
+tqdm
+matplotlib
+pillow
+h5py
+keras
